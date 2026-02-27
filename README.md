@@ -1,4 +1,4 @@
-# Siemens-Problem2
+# Siemens-Problem2 💻
 SieMarket is an online electronics store that has been growing rapidly. The company receives hundreds 
 of orders daily from customers across Europe. Each order is placed by a customer and contains one or 
 more items. For every item in an order, the system records the product name, the quantity ordered, and 
