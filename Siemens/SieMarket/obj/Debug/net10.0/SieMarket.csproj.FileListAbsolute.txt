@@ -1,0 +1,14 @@
+D:\Siemens\SieMarket\bin\Debug\net10.0\SieMarket.exe
+D:\Siemens\SieMarket\bin\Debug\net10.0\SieMarket.deps.json
+D:\Siemens\SieMarket\bin\Debug\net10.0\SieMarket.runtimeconfig.json
+D:\Siemens\SieMarket\bin\Debug\net10.0\SieMarket.dll
+D:\Siemens\SieMarket\bin\Debug\net10.0\SieMarket.pdb
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.GeneratedMSBuildEditorConfig.editorconfig
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.AssemblyInfoInputs.cache
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.AssemblyInfo.cs
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.csproj.CoreCompileInputs.cache
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.dll
+D:\Siemens\SieMarket\obj\Debug\net10.0\refint\SieMarket.dll
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.pdb
+D:\Siemens\SieMarket\obj\Debug\net10.0\SieMarket.genruntimeconfig.cache
+D:\Siemens\SieMarket\obj\Debug\net10.0\ref\SieMarket.dll
